@@ -1,0 +1,1 @@
+![](https://4.bp.blogspot.com/-Xvn0tTTIPg8/Vu8pbvjXDcI/AAAAAAAANQ4/2XeTCVggjjoRK5NN02TUmM_TYZ1Opvnyg/s640/If-opportunity-doesnt-knock-build-a-door-best-motivational-startup-quotes-entrepreneur-quote-inspiration.jpg)
